@@ -1,0 +1,94 @@
+section,name,url,description,cost
+Start here: toolkits and directories,Bellingcat Online Investigations Toolkit,https://bellingcat.gitbook.io/toolkit,"Reviewed guides to hundreds of tools, each with cost, difficulty and ethics notes",Free
+Start here: toolkits and directories,OSINT Framework,https://osintframework.com/,"Clickable tree of tools sorted by what you start with: a name, an email, an image, a domain",Free
+Start here: toolkits and directories,awesome-osint,https://github.com/jivoi/awesome-osint,One of the largest and most actively updated OSINT lists on GitHub,Free
+Geolocation,GeoHints,https://geohints.com/,"Visual reference of bollards, utility poles, signs, plates and architecture by country",Free
+Geolocation,Plonk It,https://www.plonkit.net/guide,Country-by-country guides to recognising a place from what you see on the street,Free
+Geolocation,GeoGuessr,https://www.geoguessr.com/,The Street View guessing game that trains geolocation instinct,Paid
+Geolocation,Bellingcat OpenStreetMap Search,https://osm-search.bellingcat.com/,"Find places where several features sit close together, such as a church, a bridge and a river",Free
+Geolocation,Overpass Turbo,https://overpass-turbo.eu/,Query OpenStreetMap for any combination of objects and see the results on a map,Free
+Geolocation,PeakVisor,https://peakvisor.com/,Lay a 3D terrain model over a mountain photo to find where the camera stood,Freemium
+Geolocation,SunCalc,https://www.suncalc.org/,"Sun direction and shadow length for any place and time, for working out when a photo was taken",Free
+Geolocation,Google Earth,https://earth.google.com/,"3D terrain and buildings, measuring, and (in Earth Pro) historical imagery",Free
+Geolocation,Mapillary,https://www.mapillary.com/,"Crowdsourced street-level photos, often where Street View has none",Free
+Geolocation,KartaView,https://kartaview.org/,Another open collection of street-level imagery,Free
+Satellite and aerial imagery,Copernicus Browser,https://browser.dataspace.copernicus.eu/,"Sentinel satellite images every few days, worldwide. Successor to Sentinel Hub EO Browser",Free
+Satellite and aerial imagery,Esri World Imagery Wayback,https://livingatlas.arcgis.com/wayback/,"Every version of Esri's satellite basemap since 2014, for dating changes",Free
+Satellite and aerial imagery,NASA Worldview,https://worldview.earthdata.nasa.gov/,"Daily global imagery, with layers for fires, smoke and snow",Free
+"Images, video and audio",TinEye,https://tineye.com/,"Reverse image search that can sort by oldest match, to find the first appearance",Free
+"Images, video and audio",Google Lens,https://lens.google.com/,Reverse image and object search,Free
+"Images, video and audio",Yandex Images,https://yandex.com/images/,Reverse image search that often finds matches Google misses,Free
+"Images, video and audio",Bing Visual Search,https://www.bing.com/visualsearch,A third reverse image engine worth checking,Free
+"Images, video and audio",InVID WeVerify plugin,https://chromewebstore.google.com/detail/fake-news-debunker-invid/mhccpoafgdgbhnjfhkcmgknndkeenfhe,"Browser toolbox: video keyframes, reverse search on many engines at once, forensic filters",Free
+"Images, video and audio",Forensically,https://29a.ch/photo-forensics/,"Error level analysis, clone detection, noise analysis and metadata in the browser",Free
+"Images, video and audio",FotoForensics,https://fotoforensics.com/,"Error level analysis and metadata, with tutorials",Free
+"Images, video and audio",ExifTool,https://exiftool.org/,"The reference tool for reading and writing metadata in images, video and documents",Free
+"Images, video and audio",MW YouTube Metadata,https://mattw.io/youtube-metadata/,"Exact upload time, tags and geotag of a YouTube video, playlist or channel",Free
+"Images, video and audio",MW YouTube Geofind,https://mattw.io/youtube-geofind/,Find YouTube videos uploaded with a location near a point,Free
+"Images, video and audio",yt-dlp,https://github.com/yt-dlp/yt-dlp,Download video and audio from many sites to preserve it,Free
+"Images, video and audio",Sonic Visualiser,https://www.sonicvisualiser.org/,"Spectrograms and annotation for audio analysis (Doppler, hum, gunshots)",Free
+"Aircraft, ships and vehicles",ADS-B Exchange,https://globe.adsbexchange.com/,Flight tracking that does not filter military or private aircraft on request,Free
+"Aircraft, ships and vehicles",ADSB.lol,https://adsb.lol/,"Open, unfiltered flight tracking with openly licensed data and free history",Free
+"Aircraft, ships and vehicles",adsb.fi,https://adsb.fi/,Community-run unfiltered flight tracker,Free
+"Aircraft, ships and vehicles",OpenSky Network,https://opensky-network.org/,Non-profit network with open access to flight tracking data,Free (account)
+"Aircraft, ships and vehicles",Flightradar24,https://www.flightradar24.com/,Mainstream flight tracker with good airline data (filters some aircraft),Freemium
+"Aircraft, ships and vehicles",MarineTraffic,https://www.marinetraffic.com/,AIS ship tracking and vessel details,Freemium
+"Aircraft, ships and vehicles",VesselFinder,https://www.vesselfinder.com/,"AIS ship tracking, a second opinion to MarineTraffic",Freemium
+"Aircraft, ships and vehicles",OpenRailwayMap,https://www.openrailwaymap.org/,"Railway lines, stations and signalling on a map",Free
+"Aircraft, ships and vehicles",Platesmania,https://platesmania.com/,"Photos of number plates and vehicles, grouped by country",Free
+"Usernames, email and people",WhatsMyName Web,https://whatsmyname.app/,Check a username across hundreds of sites in the browser,Free
+"Usernames, email and people",Sherlock,https://github.com/sherlock-project/sherlock,Command-line username search,Free
+"Usernames, email and people",Maigret,https://github.com/soxoj/maigret,"Command-line username search across thousands of sites, with reports",Free
+"Usernames, email and people",holehe,https://github.com/megadose/holehe,See which sites an email address is registered on (last updated 2024),Free
+"Usernames, email and people",GHunt,https://github.com/mxrch/GHunt,Investigate a Google account from an email address,Free
+"Usernames, email and people",Have I Been Pwned,https://haveibeenpwned.com/,Which data breaches an email address appears in,Free
+"Usernames, email and people",theHarvester,https://github.com/laramies/theHarvester,"Emails, subdomains and hosts for a domain from public sources",Free
+"Domains, websites and infrastructure",crt.sh,https://crt.sh/,Certificate Transparency search: subdomains and certificate history,Free
+"Domains, websites and infrastructure",DNSDumpster,https://dnsdumpster.com/,"DNS records, subdomains and hosts for a domain",Free (account)
+"Domains, websites and infrastructure",urlscan.io,https://urlscan.io/,"Scan a URL safely: screenshot, requests, IPs and related sites",Free
+"Domains, websites and infrastructure",VirusTotal,https://www.virustotal.com/,"Reputation and relations for files, URLs, domains and IPs",Free
+"Domains, websites and infrastructure",Shodan,https://www.shodan.io/,Search internet-connected devices and services,Freemium
+"Domains, websites and infrastructure",Censys,https://search.censys.io/,Search hosts and certificates seen on the internet,Freemium
+"Domains, websites and infrastructure",ViewDNS.info,https://viewdns.info/,"Reverse IP, reverse whois, DNS history and more",Free
+"Domains, websites and infrastructure",ICANN Lookup,https://lookup.icann.org/,Official registration data (RDAP/whois) for a domain,Free
+"Domains, websites and infrastructure",Wayback Machine,https://web.archive.org/,Archived versions of web pages back to the 1990s,Free
+"Domains, websites and infrastructure",archive.today,https://archive.ph/,Take a snapshot of a page on demand,Free
+"Companies, money and sanctions",OpenCorporates,https://opencorporates.com/,The largest open database of companies worldwide,Freemium
+"Companies, money and sanctions",OpenSanctions,https://www.opensanctions.org/,"Sanctions lists, politically exposed persons and wanted lists in one search",Free (non-commercial)
+"Companies, money and sanctions",ICIJ Offshore Leaks,https://offshoreleaks.icij.org/,"More than 810,000 offshore entities from the Panama, Paradise and Pandora Papers and other leaks",Free
+"Companies, money and sanctions",OCCRP Aleph Pro,https://aleph.occrp.org/,"Hundreds of datasets, registries and leaks for cross-border investigations",On request
+"Companies, money and sanctions",GLEIF LEI Search,https://search.gleif.org/,Legal Entity Identifiers and who owns whom,Free
+Crypto,Blockchair,https://blockchair.com/,Explorer for dozens of blockchains in one place,Free
+Crypto,mempool.space,https://mempool.space/,Clear Bitcoin explorer for transactions and addresses,Free
+Crypto,Etherscan,https://etherscan.io/,Ethereum explorer with address labels,Free
+Crypto,Breadcrumbs,https://www.breadcrumbs.app/,Visual tracing of funds with crowdsourced address attribution,Freemium
+"Capture, archiving and analysis",SingleFile,https://github.com/gildas-lormeau/SingleFile,Browser extension that saves a complete web page as a single HTML file,Free
+"Capture, archiving and analysis",ArchiveBox,https://github.com/ArchiveBox/ArchiveBox,Self-hosted web archive in many formats,Free
+"Capture, archiving and analysis",Bellingcat Auto Archiver,https://github.com/bellingcat/auto-archiver,Archive social media posts automatically from a spreadsheet of links,Free
+"Capture, archiving and analysis",Hunchly,https://www.hunch.ly/,"Captures every page you visit during an investigation, with hashes and notes",Paid
+"Capture, archiving and analysis",Maltego Graph,https://www.maltego.com/,Link analysis. The free Basic plan includes the Community Edition for non-commercial use,Freemium
+"Capture, archiving and analysis",QGIS,https://qgis.org/,Free GIS for mapping and measuring your findings,Free
+Norway,Norgeskart,https://www.norgeskart.no/,"Kartverket's official map with place names, property boundaries and coordinates",Free
+Norway,Norge i bilder,https://www.norgeibilder.no/,"Aerial photos of Norway, including historical flights",Free
+Norway,Høydedata,https://hoydedata.no/,"Laser-scanned terrain and surface models, with a 3D viewer",Free
+Norway,Vegbilder,https://vegbilder.atlas.vegvesen.no/,"Statens vegvesen's road images of national and county roads, a Norwegian alternative to Street View",Free
+Norway,Eiendomsregisteret (Kartverket),https://seeiendom.kartverket.no/,"Property information, and the land register after login",Free
+Norway,Brønnøysundregistrene,https://www.brreg.no/,Company register with roles such as board members and owners of sole proprietorships,Free
+Norway,Proff,https://www.proff.no/,"Company accounts and roles, searchable by person",Freemium
+Norway,1881,https://www.1881.no/,"Phone directory: name, number and address",Free
+Norway,Gule Sider,https://www.gulesider.no/,Phone directory and maps,Free
+Norway,Statens vegvesen: Finn eier,https://www.vegvesen.no/kjoretoy/kjop-og-salg/kjoretoyopplysninger/finn-eier/,Who owns a vehicle (login or SMS). Searches are logged,Free
+Norway,Søk i skattelistene,https://www.skatteetaten.no/person/skatt/skatteoppgjor/sok-i-skattelistene/,"Income, wealth and tax. The person can see that you searched",Free (login)
+Norway,eInnsyn,https://einnsyn.no/,Public postal journals from the state and municipalities,Free
+Norway,Lovdata,https://lovdata.no/,"Laws, regulations and published court decisions",Freemium
+Norway,Nasjonalbiblioteket,https://www.nb.no/,"Digitised newspapers, books and broadcasts. Much of it needs a Norwegian IP address",Free
+Norway,Digitalarkivet,https://www.digitalarkivet.no/,"Censuses, church books and other historical records",Free
+Norway,Seklima,https://seklima.met.no/,Historical weather observations from Norwegian stations,Free
+Norway,BarentsWatch,https://www.barentswatch.no/,"Maritime data for Norwegian waters, including AIS",Free
+Practice and challenges,Gralhix OSINT exercises,https://gralhix.com/list-of-osint-exercises/,"Free exercises from easy to hard, each with a video walkthrough",Free
+Practice and challenges,Trace Labs Search Party,https://www.tracelabs.org/,CTF where the flags are real leads on missing persons cases,Free
+Practice and challenges,TryHackMe: OhSINT,https://tryhackme.com/room/ohsint,Beginner-friendly guided OSINT room,Free (account)
+Practice and challenges,Quiztime,https://gijn.org/stories/the-daily-quiz-that-teaches-journalists-how-to-geolocate-images/,Daily geolocation quiz community (link is GIJN's introduction to it),Free
+Learning and methodology,Berkeley Protocol,https://humanrights.berkeley.edu/programs-projects/tech-human-rights-program/berkeley-protocol,"International standard for collecting, verifying and preserving digital open source evidence (UN OHCHR)",Free
+Learning and methodology,Bellingcat how-tos,https://www.bellingcat.com/resources/how-tos/,Step-by-step guides from real investigations,Free
+Learning and methodology,GIJN resources,https://gijn.org/,Tipsheets and guides from the Global Investigative Journalism Network,Free
