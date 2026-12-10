@@ -210,15 +210,6 @@ Norwegian sources. Many lookups require BankID and are logged, and the person ca
 | [Bellingcat how-tos](https://www.bellingcat.com/resources/how-tos/) | Step-by-step guides from real investigations | Free |
 | [GIJN resources](https://gijn.org/) | Tipsheets and guides from the Global Investigative Journalism Network | Free |
 
-## Use them responsibly
-
-- **Have a reason and a legal basis.** OSINT is research, not a licence to snoop. Know why you are looking and what you are allowed to do with what you find.
-- **Look, don't touch.** Don't contact, follow, friend or message the people you research, and don't log in where you aren't allowed.
-- **Collect as little as you need**, and store it securely.
-- **Preserve and document.** Capture pages with dates and URLs (see [Capture, archiving and analysis](#capture-archiving-and-analysis)), so your findings can be checked.
-- **Verify before you conclude.** One source is a lead, not a fact.
-- **Mind your own footprint.** Some sites log who searches, and some, like the Norwegian tax lists, show the person who looked them up.
-
 Face recognition search engines are deliberately left out of this list.
 
 ## Contributing
