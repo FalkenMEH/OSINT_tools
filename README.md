@@ -21,7 +21,6 @@ Every link was checked in December 2026, and a GitHub Action checks them again e
 - [Norway](#norway)
 - [Practice and challenges](#practice-and-challenges)
 - [Learning and methodology](#learning-and-methodology)
-- [Use them responsibly](#use-them-responsibly)
 
 ## Top 10
 
